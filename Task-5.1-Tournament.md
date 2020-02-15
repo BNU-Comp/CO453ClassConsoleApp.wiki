@@ -1,6 +1,6 @@
 # Description
 This class will ask the user for a tournament score for each of the players in the names array
-# Task List
+# User Requirements
 1. Add another method to the class, called showScores() .. this should clear the screen and then display
 all the scores in the form:
 > Tournament Scores
