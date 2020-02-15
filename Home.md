@@ -1,5 +1,5 @@
-# CO453 Applications Programming 2019-2020
-## C# Console Applications
+# CO453 Applications Programming
+## C# Console Applications 2019-2020
 ### by Derek Peacock
 These are a set of tasks set each week as defined in the handout
 
