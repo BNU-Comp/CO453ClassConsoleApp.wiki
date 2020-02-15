@@ -13,3 +13,10 @@ all the scores in the form:
 # Class Diagram
 # Screen Shots
 # Testing
+## Example Test Table
+| Test  | Data  | Expected  | Actual  |  Comment |
+|---|:-:|:-:|:-:|---|
+| Test 1  |  10 |  4000 | 4000 |  ok |
+| Test 2  |  20 |  8000 | 8000 |  ok |
+| Test 3  | "Derek"  | "He"   | as expected  |  ok |
+| Test 4  | "Veena"  | "She"  | as expected  |  ok |
