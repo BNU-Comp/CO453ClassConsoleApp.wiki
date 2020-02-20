@@ -15,6 +15,7 @@ DETERMINED" as above (e.g. The computer chose STONE)
 e.g. it should work if you choose SCISSORS or scissors or Scissors, etc. 
 # Use Case Analysis
 # Class Diagram
+
 # Screen Shots
 # Testing
 ## Example Test Table
