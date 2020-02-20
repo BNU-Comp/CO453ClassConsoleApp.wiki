@@ -9,11 +9,10 @@ These are a set of tasks set each week as defined in the handout
 * [Markdown Table Generator](https://www.tablesgenerator.com/markdown_tables)
 ## Example Test Table
 | Test  | Data  | Expected  | Actual  |  Comment |
-|---|:-:|:-:|:-:|---|
+|---|:-:|:-:|:-:|:-:|
 | Draw  |  Player = Stone, Comp = Stone |  Draw| Draw |  ok |
-| Test 2  |  20 |  8000 | 8000 |  ok |
-| Test 3  | "Derek"  | "He"   | as expected  |  ok |
-| Test 4  | "Veena"  | "She"  | as expected  |  ok |
+| Win  |  Player = Stone, Comp = Scissors |  Player wins | Player wins |  ok |
+
 #Marking 
 * 5.0 🥇  No more than one deviation from best practice, IS documentation complete
 * -1.0 🔢 Documentation for IS examples missing
