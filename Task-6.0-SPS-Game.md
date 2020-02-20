@@ -15,12 +15,8 @@ DETERMINED" as above (e.g. The computer chose STONE)
 e.g. it should work if you choose SCISSORS or scissors or Scissors, etc. 
 # Use Case Analysis
 # Class Diagram
-
-<img src="images/SPS%20Classes.jpg" alt="SPS Image" />
-
 ![SPS Classes](images/SPS%20Classes.jpg)
 # Screen Shots
-
 # Testing
 ## Example Test Table
 | Test  | Data  | Expected  | Actual  |  Comment |
