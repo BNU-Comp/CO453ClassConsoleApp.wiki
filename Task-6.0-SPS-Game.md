@@ -17,7 +17,7 @@ e.g. it should work if you choose SCISSORS or scissors or Scissors, etc.
 # Class Diagram
 ![SPS Classes](https://user-images.githubusercontent.com/11460300/74923944-87cb4900-53c9-11ea-93dc-de3585948f90.jpg)
 ![Why does this image not show?](CO453_ClassConsoleApp/images/SPS%20Classes.jpg)
-
+[[CO453_ClassConsoleApp/images/SPS%20Classes.jpg]]
 # Screen Shots
 ![Distance to Miles](CO453_ClassConsoleApp/images/DistanceToMiles.jpg)
 # Testing
