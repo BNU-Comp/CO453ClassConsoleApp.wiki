@@ -19,7 +19,8 @@ These are a set of tasks set each week as defined in the handout
 * -1.0 🔢 Documentation for IS examples missing
 * -0.5 🔢 Block Comments missing from class or method (max -2.0)
 * -0.5 🔢 Poor name choice, poor layout or poor structure (max -2.5)
-*  2.0 🔢 Code all there but does not work correctly, documentation complete
+* 2.5 🔢 Almost any fully working code 
+* 2.0 🔢 Code all there but does not work correctly, documentation complete
 * 1.5 🔢 Code all there but does not work, documentation incomplete
 * 1.0 🔢 Most code complete but does not work
 * 0.5 🔢 At least half the code is complete but does not work
