@@ -15,7 +15,7 @@ These are a set of tasks set each week as defined in the handout
 | Test 3  | "Derek"  | "He"   | as expected  |  ok |
 | Test 4  | "Veena"  | "She"  | as expected  |  ok |
 #Marking 
-* 5.0 🥇  No more than one deviation from best practice
+* 5.0 🥇  No more than one deviation from best practice, IS documentation complete
 * -1.0 🔢 Documentation for IS examples missing
 * -0.5 🔢 Block Comments missing from class or method (max -2.0)
 * -0.5 🔢 Poor name choice, poor layout or poor structure (max -2.5)
