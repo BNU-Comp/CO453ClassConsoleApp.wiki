@@ -15,7 +15,8 @@ DETERMINED" as above (e.g. The computer chose STONE)
 e.g. it should work if you choose SCISSORS or scissors or Scissors, etc. 
 # Use Case Analysis
 # Class Diagram
-
+![SPS Classes](https://user-images.githubusercontent.com/11460300/74923944-87cb4900-53c9-11ea-93dc-de3585948f90.jpg)
+![SPS Image]()
 # Screen Shots
 # Testing
 ## Example Test Table
