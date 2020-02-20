@@ -19,6 +19,7 @@ e.g. it should work if you choose SCISSORS or scissors or Scissors, etc.
 ![Why does this image not show?](CO453_ClassConsoleApp/images/SPS%20Classes.jpg)
 
 # Screen Shots
+![Distance to Miles](CO453_ClassConsoleApp/images/DistanceToMiles.jpg)
 # Testing
 ## Example Test Table
 | Test  | Data  | Expected  | Actual  |  Comment |
