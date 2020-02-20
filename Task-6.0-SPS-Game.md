@@ -18,7 +18,7 @@ e.g. it should work if you choose SCISSORS or scissors or Scissors, etc.
 
 <img src="images/SPS%20Classes.jpg" alt="SPS Image" />
 
-[SPS Classes](images/SPS%20Classes.jpg)
+![SPS Classes](images/SPS%20Classes.jpg)
 # Screen Shots
 
 # Testing
