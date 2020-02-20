@@ -9,7 +9,7 @@ These are a set of tasks set each week as defined in the handout
 * [Markdown Table Generator](https://www.tablesgenerator.com/markdown_tables)
 ## Example Test Table
 | Test  | Data  | Expected  | Actual  |  Comment |
-|---|:-:|:-:|:-:|---|
+|---|:-:|:-:|:-:|:-:|
 | Test 1  |  10 |  4000 | 4000 |  ok |
 | Test 2  |  20 |  8000 | 8000 |  ok |
 | Test 3  | "Derek"  | "He"   | as expected  |  ok |
