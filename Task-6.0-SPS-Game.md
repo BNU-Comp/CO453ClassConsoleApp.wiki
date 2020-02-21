@@ -1,5 +1,5 @@
 # Description
-This program plays a computerised version of Stone-Paper-Scissors
+This program plays a computerised version of Rock-Paper-Scissors
 # Tasks To Complete
 * Change the background and foreground colours to your own choice.
 * Modify the program so that all the computer choices are described correctly, instead of "NOT YET
